@@ -1,0 +1,27 @@
+.navbar {
+  background: #020617;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e293b;
+}
+
+.navbar h1 {
+  font-size: 1.3rem;
+  color: #38bdf8;
+}
+
+.navbar-right span {
+  margin-right: 1rem;
+  color: #94a3b8;
+}
+
+.navbar button {
+  background: #ef4444;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}

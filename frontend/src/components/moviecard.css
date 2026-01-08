@@ -1,0 +1,45 @@
+.movie-card {
+  background: #020617;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 1rem;
+}
+
+.movie-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.director {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.genre {
+  color: #38bdf8;
+  font-size: 0.85rem;
+}
+
+.details-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #2563eb;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
